@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Checklist de Calidad</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    h2 { margin-top: 30px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: 6px; }
+    th { background: #f0f0f0; }
+    input[type="checkbox"] { transform: scale(1.2); }
+  </style>
+</head>
+<body>
+
+<h1>Ahora puedes usar Checklist para que cada llamada o interacción valides los item de Calidad</h1>
+
+<h2>Solución en primer contacto</h2>
+<table>
+  <tr>
+    <th>Categoría</th>
+    <th>Error</th>
+    <th>Atributo</th>
+    <th>OK</th>
+  </tr>
+
+  <tr>
+    <td>Bienvenida</td>
+    <td>NCE</td>
+    <td>¿El agente confirmó la comprensión del cliente sobre la información brindada?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>NCE</td>
+    <td>¿El agente hizo alguna pregunta para comprender la necesidad del cliente?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>NCE</td>
+    <td>¿El agente le dice al cliente la prioridad antes de finalizar el contacto?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+
+  <tr>
+    <td>Trato cordial</td>
+    <td>NCE</td>
+    <td>¿El agente le informa al cliente el estado del caso?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+
+  <tr>
+    <td>Identificación</td>
+    <td>CE</td>
+    <td>¿El agente mantuvo una comunicación respetuosa sin culpabilizar al cliente por el incidente?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+  
+    <tr>
+    <td>Trato cordial</td>
+    <td>NCE</td>
+    <td>¿El agente menciona brevemente el problema, solicitud, petición o situación informado por el cliente?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+  
+    <tr>
+    <td>Trato cordial</td>
+    <td>NCE</td>
+    <td>¿El agente le informa al cliente el estado del caso?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+  
+    <tr>
+    <td>Trato cordial</td>
+    <td>NCE</td>
+    <td>¿El agente proporcionó información detallada sobre el progreso y las gestiones realizadas en el caso, indicando además si está abierto, cerrado o escalado?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+  
+  
+   <tr>
+    <td>Trato cordial</td>
+    <td>NCE</td>
+    <td>¿Se detecta que el agente confirma al cliente que el caso se resuelve y se cierra durante ese contacto?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+  
+  
+   <tr>
+    <td>Trato cordial</td>
+    <td>NCE</td>
+    <td>¿Se detecta que el agente solicita al cliente evaluar o calificar el servicio recibido?</td>
+    <td><input type="checkbox"></td>
+  </tr>
+  
+   
+
+
+</body>
+</html>
